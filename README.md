@@ -22,3 +22,17 @@ Machine Learning project to predict student final exam marks.
 
 \- R2 Score
 
+
+
+\## Project Status
+
+Currently in development.
+
+
+
+\## Developer
+
+Hariharan
+
+
+
