@@ -36,3 +36,7 @@ Hariharan
 
 Learning Git Reset command.
 
+
+
+Model used: KNN Regressor
+
