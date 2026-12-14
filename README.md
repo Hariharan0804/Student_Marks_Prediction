@@ -37,10 +37,5 @@ Hariharan
 Learning Git Reset command.
 
 
-
-<<<<<<< HEAD
-Model used: Random Forest Regressor
-=======
-Model used: KNN Regressor
->>>>>>> feature/conflict-practice
+Model status: Random Forest model updated
 
