@@ -36,3 +36,7 @@ Hariharan
 
 Learning Git Reset command.
 
+
+
+Model used: Random Forest Regressor
+
