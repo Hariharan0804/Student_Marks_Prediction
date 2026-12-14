@@ -34,5 +34,5 @@ Currently in development.
 
 Hariharan
 
-
+Learning Git Reset command.
 
